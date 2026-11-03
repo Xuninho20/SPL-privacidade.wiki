@@ -4,14 +4,14 @@
 
 ## 1. Sobre a extensão
 
-È uma extensão para o navegador Google Chrome, desenvolvida com a finalidade de automatizar o processo de login no sistema SAPIENS, permitindo que o usuário configure suas credenciais e agende a realização automática do acesso.
+È uma extensão para o navegador Google Chrome, desenvolvida com a finalidade de automatizar o processo de login no sistema, permitindo que o usuário configure suas credenciais e agende a realização automática do acesso.
 
 ## 2. Dados utilizados
 
 A extensão utiliza as seguintes informações fornecidas pelo próprio usuário:
 
 - Matrícula ou identificação de acesso.
-- Senha de acesso ao sistema SAPIENS.
+- Senha de acesso ao sistema.
 - Data e horário definidos para o agendamento do login.
 
 Essas informações são utilizadas exclusivamente para executar as funcionalidades solicitadas pelo usuário.
@@ -24,7 +24,7 @@ A extensão não mantém banco de dados próprio para armazenar as credenciais d
 
 ## 4. Compartilhamento de dados
 
-A SPL SAPIENS não vende, comercializa ou compartilha informações pessoais dos usuários com terceiros.
+Não vende, comercializa ou compartilha informações pessoais dos usuários com terceiros.
 
 As informações fornecidas são utilizadas exclusivamente para a finalidade de automatização do login.
 
